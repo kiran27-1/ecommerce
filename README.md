@@ -1,4 +1,4 @@
-# ShopMate â€” E-Commerce Landing Page
+# ShopMate - E-Commerce Landing Page
 
 A clean, responsive e-commerce landing page built with vanilla HTML, CSS, and JavaScript.
 
